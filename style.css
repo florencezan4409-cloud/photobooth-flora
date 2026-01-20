@@ -1,0 +1,69 @@
+body {
+    background-color: #d1e9ff; /* Biru Pastel */
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+h1 { margin: 10px 0 20px; color: #333; text-shadow: 1px 1px white; }
+
+.container { width: 100%; max-width: 450px; text-align: center; }
+
+.camera-section {
+    position: relative;
+    border: 8px solid white;
+    border-radius: 20px;
+    background: #000;
+    overflow: hidden;
+    aspect-ratio: 4/3; /* Agar kotak kamera tidak berubah-ubah */
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Solusi agar preview kamera tidak gepeng */
+    transform: scaleX(-1); /* Efek Cermin */
+}
+
+.timer {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 100px; color: white; font-weight: bold;
+    text-shadow: 0 0 20px rgba(0,0,0,0.5);
+    pointer-events: none;
+}
+
+.controls {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 15px; border-radius: 20px; margin: 15px 0;
+}
+
+.button-group { display: flex; justify-content: center; gap: 5px; margin-bottom: 15px; flex-wrap: wrap; }
+
+button {
+    padding: 8px 12px; border: 2px solid #4a90e2;
+    background: white; cursor: pointer; border-radius: 10px;
+    font-weight: bold; font-size: 0.9em;
+}
+
+button.active { background: #4a90e2; color: white; }
+
+.main-btn {
+    width: 100%; padding: 15px; font-size: 1.1em;
+    background: #ff85a2; color: white; border: none;
+    border-radius: 15px; cursor: pointer; font-weight: bold;
+}
+
+.download-btn { background: #28a745; margin-top: 20px; }
+
+#stripResult { margin-top: 20px; display: flex; justify-content: center; }
+
+.final-img-preview {
+    width: 100%; max-width: 280px;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}

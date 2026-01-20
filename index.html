@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>✦ Flora's Booth ✦</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>✦ Flora's Booth ✦</h1>
+
+    <div class="container">
+        <div class="camera-section">
+            <video id="webcam" autoplay playsinline></video>
+            <div id="timer" class="timer"></div>
+        </div>
+
+        <div class="controls">
+            <p>Pilih Filter:</p>
+            <div class="button-group">
+                <button class="filter-btn active" data-filter="none">Normal</button>
+                <button class="filter-btn" data-filter="grayscale(100%)">B&W</button>
+                <button class="filter-btn" data-filter="sepia(100%)">Retro</button>
+                <button class="filter-btn" data-filter="brightness(1.2) contrast(1.1)">Glow</button>
+            </div>
+
+            <p>Jumlah Strip:</p>
+            <div class="button-group">
+                <button class="strip-btn active" data-count="1">1 Foto</button>
+                <button class="strip-btn" data-count="2">2 Foto</button>
+                <button class="strip-btn" data-count="3">3 Foto</button>
+            </div>
+
+            <button id="startBtn" class="main-btn">MULAI FOTO</button>
+        </div>
+
+        <div id="resultArea">
+            <div id="stripResult"></div>
+            <button id="downloadBtn" class="main-btn download-btn" style="display:none;">UNDUH HASIL</button>
+        </div>
+    </div>
+
+    <canvas id="finalCanvas" style="display:none;"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
